@@ -78,9 +78,6 @@ The table, the summary counts and the drawer all read from the same cache, so th
 
 I used real table markup, labelled every input, and made sure status is always text and never only color. Everything works by keyboard with visible focus, summary cards expose `aria-pressed`, errors use `role="alert"`, and the disabled "Return to service" button explains itself with `aria-describedby`. Animations respect reduced motion.
 
-## Testing
-
-[Update this to match the tests you actually wrote.] Filter and sort logic is covered with unit tests, and the main page states (loading, error, empty) and the return-to-service rule are covered with Testing Library.
 
 ## Tradeoffs
 
